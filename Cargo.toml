@@ -1,0 +1,16 @@
+[package]
+name = "ewesfullib"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+
+[dependencies.futures-util]
+version = "0.3.4"
+default-features = false
+features = ["alloc"]
+
+[dependencies.crossbeam-queue]
+version = "0.3.11"
+default-features = false
+features = ["alloc"]
