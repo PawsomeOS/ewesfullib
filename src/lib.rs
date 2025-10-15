@@ -5,6 +5,9 @@ pub mod bitwise;
 
 pub(crate) mod prelude;
 
+#[cfg(not(feature = "std"))]
+extern crate alloc;
+
 #[cfg(test)]
 mod tests {
     
