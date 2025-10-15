@@ -1,9 +1,15 @@
 [package]
 name = "ewesfullib"
-version = "0.1.0"
+version = "0.1.1"
 edition = "2024"
 
+[features]
+default = ["std"]
+std = []
+
 [dependencies]
+spin = "0.5.2"
+volatile = "0.2.6"
 
 [dependencies.futures-util]
 version = "0.3.4"
